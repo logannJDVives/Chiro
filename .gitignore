@@ -1,0 +1,7 @@
+.venv/
+venv/
+config.json
+data/*.db
+exports/
+__pycache__/
+*.pyc
